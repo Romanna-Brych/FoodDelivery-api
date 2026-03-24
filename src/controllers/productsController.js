@@ -1,4 +1,4 @@
-import Product from '../models/Product.js';
+import Product from '../models/product.js';
 
 export const getProductsController = async (req, res) => {
   const { shopId, category, sortBy, order } = req.query;
