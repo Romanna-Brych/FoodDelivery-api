@@ -1,4 +1,4 @@
-import Shop from '../models/Shop.js';
+import Shop from '../models/shop.js';
 
 export const getShopsController = async (req, res) => {
   const { minRating, maxRating } = req.query;
