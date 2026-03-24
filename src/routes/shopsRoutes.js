@@ -1,9 +1,10 @@
 import express from 'express';
+import { getShopsController } from '../controllers/shopsController.js';
+import { celebrate } from 'celebrate';
+import { getShopsSchema } from '../validation/shopsValidation.js';
 
 const router = express.Router();
 
-router.get('/', (req, res) => {
-  res.json({ message: 'GET shops works' });
-});
+router.get('/shops', celebrate(getShopsSchema), getShopsController);
 
 export default router;

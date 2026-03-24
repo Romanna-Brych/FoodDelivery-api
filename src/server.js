@@ -21,9 +21,9 @@ app.use(express.json({ limit: '10mb' }));
 app.use(cors());
 app.use(helmet());
 
-app.use('/api/shops', shopsRouter);
-app.use('/api/products', productsRouter);
-app.use('/api/orders', ordersRouter);
+app.use(shopsRouter);
+app.use(productsRouter);
+app.use(ordersRouter);
 
 app.use(notFoundHandler);
 app.use(errors());
