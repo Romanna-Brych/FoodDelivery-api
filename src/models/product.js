@@ -24,7 +24,7 @@ const productSchema = new Schema(
     category: {
       type: String,
       required: true,
-      enum: ['Burgers', 'Drinks', 'Desserts', 'Pizza', 'Sushi'],
+      enum: ['Pasta', 'Rice', 'Salads', 'Healthy', 'Tacos','Snacks', 'BBQ', 'Vegan', 'Drinks', 'Asian', 'Dessert'],
     },
     description: {
       type: String,
